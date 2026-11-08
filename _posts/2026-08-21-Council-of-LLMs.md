@@ -6,10 +6,13 @@ tags:
     - Meta
     - Programming
     - Projects
-repost: ""
+    - LLMs
+repost: "" #"dev.to"
+last_modified_at: 2026-11-08 15:55:00
 ---
 
 Wow. There's been a lot going on about &ldquo;AI&rdquo; and it's use in the creative process. Or at least in content generation. And coding. And checking coding and content. And anything else anyone can find a way to be happy or sad or mad (whatever looks like it will get those clicks) about &ldquo;AI&rdquo;.
+
 <!--more-->
 
 ## First Things First
@@ -76,12 +79,16 @@ At some point I'll put together an abbreviated version of this so it will appear
 
 I don't know if this will be useful or the source of the frustrating kind of &ldquo;feedback&rdquo;, time will tell.
 
+*Updated 08 Nov. 2026:* Added new "[LLMs][7]" tag. No actual content was changed.
+{: .notice--info}
+
 [1]: https://youtu.be/S0Kpe77UEJY
 [2]: https://randsinrepose.com/archives/how-grumbles-helps/
 [3]: {% post_url 2025-12-02-Alive-and-Well-Mostly %}
 [4]: https://en.wikipedia.org/wiki/Post-chemotherapy_cognitive_impairment
 [5]: https://academic.oup.com/book/30618?login=false
 [6]: https://rubberduckdebugging.com/
+[7]: {{ "LLMs" | tag_url | relative_url }}
 
 <!--
 
