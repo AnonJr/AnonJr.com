@@ -9,3 +9,6 @@ Wookiee
 peshat
 
 AnonJr
+
+WhisperAI
+IntelliSense
