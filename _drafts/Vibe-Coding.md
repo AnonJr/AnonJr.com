@@ -43,3 +43,4 @@ And that's why I'm not comfortable with the push some are making towards the far
 
 [1]: https://dailytechnewsshow.com/
 [2]: {% post_url 2026-08-21-Council-of-LLMs %}
+[3]: https://open.substack.com/pub/radicalinsider/p/vibe-coded-software-has-hit-its-limit?r=4jsn99
