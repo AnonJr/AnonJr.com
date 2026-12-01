@@ -11,3 +11,10 @@ sass:
 collections:
   styleguide:
     output               : false
+
+# Analytics
+analytics:
+  provider               : "google-gtag" # false (default), "google", "google-universal", "google-gtag", "custom"
+  google:
+    tracking_id          : GTM-PQMTGGPW
+    anonymize_ip         : true # true, false (default)
